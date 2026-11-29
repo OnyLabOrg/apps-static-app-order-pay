@@ -1,1 +1,0 @@
-import{_ as o}from"./catalog-nutrition.vue_vue_type_script_setup_true_lang-BSc_q0w3.js";import"./index-D1C0gTFx.js";import"./VRow-Ckh6V4L2.js";/* empty css              */import"./VChip-CjyFyIIB.js";import"./VSlideGroup-DwZOVs_n.js";import"./VAvatar-CgYMNU46.js";import"./VImg-C6TUvRAs.js";import"./index-BvQL7YJH.js";export{o as default};
