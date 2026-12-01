@@ -1,0 +1,1 @@
+import{_ as o}from"./pick-customer.vue_vue_type_script_setup_true_lang-DS5eDOdl.js";import"./index-DiQlv8Ap.js";import"./VList-Dg7pw0d9.js";import"./ssrBoot-BPVZG04K.js";import"./createSimpleFunctional-rLnKFFQ4.js";import"./VAvatar-B1_i-EoG.js";import"./VImg-DSknlX-q.js";import"./index-DVPhTzmH.js";import"./VDivider-DwYzhgXS.js";import"./VAlert-D5Ypjv_e.js";export{o as default};
